@@ -1,0 +1,6 @@
+C:\Users\UCC20313\Downloads\Examen_T2_Cachi_Verastegui\Biblioteca_T2_Rojas_Yopla\bin\Debug\Biblioteca_T2_Rojas_Yopla.dll
+C:\Users\UCC20313\Downloads\Examen_T2_Cachi_Verastegui\Biblioteca_T2_Rojas_Yopla\bin\Debug\Biblioteca_T2_Rojas_Yopla.pdb
+C:\Users\UCC20313\Downloads\Examen_T2_Cachi_Verastegui\Biblioteca_T2_Rojas_Yopla\obj\Debug\Biblioteca_T2_Rojas_Yopla.csproj.AssemblyReference.cache
+C:\Users\UCC20313\Downloads\Examen_T2_Cachi_Verastegui\Biblioteca_T2_Rojas_Yopla\obj\Debug\Biblioteca_T2_Rojas_Yopla.csproj.CoreCompileInputs.cache
+C:\Users\UCC20313\Downloads\Examen_T2_Cachi_Verastegui\Biblioteca_T2_Rojas_Yopla\obj\Debug\Biblioteca_T2_Rojas_Yopla.dll
+C:\Users\UCC20313\Downloads\Examen_T2_Cachi_Verastegui\Biblioteca_T2_Rojas_Yopla\obj\Debug\Biblioteca_T2_Rojas_Yopla.pdb

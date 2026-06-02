@@ -1,0 +1,10 @@
+C:\Users\UCC20313\Downloads\Examen_T2_Cachi_Verastegui\Examen_T2_Cachi_Verastegui\bin\Debug\Examen_T2_Cachi_Verastegui.exe.config
+C:\Users\UCC20313\Downloads\Examen_T2_Cachi_Verastegui\Examen_T2_Cachi_Verastegui\bin\Debug\Examen_T2_Cachi_Verastegui.exe
+C:\Users\UCC20313\Downloads\Examen_T2_Cachi_Verastegui\Examen_T2_Cachi_Verastegui\bin\Debug\Examen_T2_Cachi_Verastegui.pdb
+C:\Users\UCC20313\Downloads\Examen_T2_Cachi_Verastegui\Examen_T2_Cachi_Verastegui\bin\Debug\Biblioteca_T2_Rojas_Yopla.dll
+C:\Users\UCC20313\Downloads\Examen_T2_Cachi_Verastegui\Examen_T2_Cachi_Verastegui\bin\Debug\Biblioteca_T2_Rojas_Yopla.pdb
+C:\Users\UCC20313\Downloads\Examen_T2_Cachi_Verastegui\Examen_T2_Cachi_Verastegui\obj\Debug\Examen_T2_Cachi_Verastegui.csproj.AssemblyReference.cache
+C:\Users\UCC20313\Downloads\Examen_T2_Cachi_Verastegui\Examen_T2_Cachi_Verastegui\obj\Debug\Examen_T2_Cachi_Verastegui.csproj.CoreCompileInputs.cache
+C:\Users\UCC20313\Downloads\Examen_T2_Cachi_Verastegui\Examen_T2_Cachi_Verastegui\obj\Debug\Examen_T.A6319274.Up2Date
+C:\Users\UCC20313\Downloads\Examen_T2_Cachi_Verastegui\Examen_T2_Cachi_Verastegui\obj\Debug\Examen_T2_Cachi_Verastegui.exe
+C:\Users\UCC20313\Downloads\Examen_T2_Cachi_Verastegui\Examen_T2_Cachi_Verastegui\obj\Debug\Examen_T2_Cachi_Verastegui.pdb
